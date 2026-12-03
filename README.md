@@ -2,7 +2,8 @@
 
 An interactive, three-page Power BI dashboard that explores India's digital payments using the public [PhonePe Pulse](https://github.com/PhonePe/pulse) data (2018 Q1 to 2026 Q2). It includes a geographic map of India, 10 dropdown controls, top-N rankings, growth analysis (YoY, QoQ, CAGR) and engagement KPIs.
 
-**Author:** [Your Name]
+**Author:** **Saish Bhalchandra Bore**
+[LinkedIn](https://www.linkedin.com/in/saish-bore-59068926b)
 
 ## Screenshots
 
@@ -77,7 +78,7 @@ The script clones the PhonePe Pulse repository (requires Git) and writes the CSV
 
 ## Data notes and limitations
 
-- Source: PhonePe Pulse repository. The data belongs to PhonePe; see the original repository for its licence terms.
+- Source: PhonePe Pulse (https://github.com/PhonePe/pulse), released under the CDLA-Permissive-2.0 open data licence. The data belongs to PhonePe.
 - The current repository no longer publishes **app opens**, **device brands**, **insurance data** or **pincode rankings**, so those were not included. Engagement is measured as transactions per registered user.
 - Transaction **amount** is available only at district level, so state totals are sums of districts.
 - **Registered users** is a running total, so the dashboard uses the latest quarter in the selection and never adds it across quarters. Summing across states counts anyone registered in more than one state twice.
